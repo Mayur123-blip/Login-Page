@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #1e1e2f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.container {
+    display: flex;
+    width: 900px;
+    height: 500px;
+    background: #2a2a40;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.left {
+    flex: 1;
+    background: linear-gradient(135deg, #5f5fff, #8a2be2);
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.left h1 {
+    font-size: 20px;
+}
+
+.left p {
+    font-size: 18px;
+}
+
+.right {
+    flex: 1;
+    padding: 40px;
+    color: white;
+}
+
+.right h2 {
+    margin-bottom: 5px;
+}
+
+.right span {
+    font-size: 12px;
+    color: #bbb;
+}
+
+.name {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #3a3a55;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin: 0;   /* important */
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #6a5acd;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.or {
+    text-align: center;
+    margin: 15px 0;
+    font-size: 12px;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+}
+
+.social button {
+    background: #3a3a55;
+}
